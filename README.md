@@ -170,11 +170,12 @@ Writepad bundles Pandoc, Microsoft Edge WebView2, WeCantSpell.Hunspell and Hunsp
 
 ## Preuzimanje
 
-- [Preuzmi writepad_setup_3.5.exe](https://github.com/nrundek/WritePad/releases/download/v3.5/writepad_setup_3.5.exe)
-- [Preuzmi CHANGELOG.md](https://github.com/nrundek/WritePad/releases/download/v3.5/CHANGELOG.md)
+- [Preuzmi Tiflolab_ScratchBlocks-1.4-setup.exe](https://github.com/nrundek/WritePad/releases/download/v3.5/Tiflolab_ScratchBlocks-1.4-setup.exe)
 - [Stranica izdanja (Release)](https://github.com/nrundek/WritePad/releases/tag/v3.5)
 
-**Veb stranica aplikacije:** https://nrundek.github.io/
+## Slike aplikacije
+
+![Slika aplikacije 1](screenshots/Tiflolab_ScratchBlocks-1.4-snimka.png)
 
 ---
 *Objavljeno pomoću programa GH Programs.*
